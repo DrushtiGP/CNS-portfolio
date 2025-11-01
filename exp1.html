@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Experiment 1 – Substitution Cipher</title>
+  <link rel="stylesheet" href="experiment.css">
+</head>
+<body>
+<header>
+  <div class="logo"><a href="index.html">CNS Lab Portfolio</a></div>
+  <div class="menu">
+    <a href="index.html#experiments">Home</a>
+  </div>
+</header>
+
+<section>
+  <h1>Experiment 1: Implementation of Substitution Cipher</h1>
+
+  <h2>Aim</h2>
+  <p>To implement a Substitution Cipher for encrypting and decrypting text messages.</p>
+
+  <h2>Theory</h2>
+  <p>A substitution cipher replaces each letter of the plaintext with another letter based on a key mapping. 
+     It is one of the simplest forms of encryption, where the key is a shuffled alphabet used for encoding and decoding.</p>
+
+  <h2>Steps</h2>
+  <ol>
+    <li>Choose a key – a permutation of all alphabets.</li>
+    <li>Replace each letter of plaintext with the mapped letter in the key.</li>
+    <li>Leave spaces or symbols unchanged.</li>
+    <li>For decryption, reverse the mapping process.</li>
+  </ol>
+
+  <h2>Code</h2>
+  <pre><code>def encrypt(text, key):
+    text = text.upper()
+    cipher = ""
+    for char in text:
+        if char.isalpha():
+            cipher += key[ord(char) - 65]
+        else:
+            cipher += char
+    return cipher
+
+def decrypt(cipher, key):
+    plain = ""
+    for char in cipher:
+        if char.isalpha():
+            plain += chr(key.index(char) + 65)
+        else:
+            plain += char
+    return plain
+
+key = "QWERTYUIOPASDFGHJKLZXCVBNM"
+msg = "HELLO WORLD"
+encrypted = encrypt(msg, key)
+decrypted = decrypt(encrypted, key)
+
+print("Original  :", msg)
+print("Encrypted :", encrypted)
+print("Decrypted :", decrypted)
+</code></pre>
+
+
+
+  <h2>Result Screenshot</h2>
+  <div class="screenshot"><img src="screenshot1.png" alt="Substitution Cipher Output"></div>
+</section>
+</body>
+</html>

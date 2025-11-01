@@ -1,0 +1,88 @@
+<!-- File: index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CNS Lab Portfolio</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet" />
+  <!-- External Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <nav>
+      <div class="logo"><a href="#hero">CNS Portfolio</a></div>
+      <div class="menu">
+        <a href="#hero">Home</a>
+        <a href="#about">About</a>
+        <a href="#experiments">Experiments</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero" class="content-section">
+    <h1>Hi, I'm Drushti</h1>
+    <p class="tagline">Cryptography & Network Security | Lab Portfolio</p>
+    <a href="#contact" class="btn">Get In Touch</a>
+  </section>
+
+  <!-- About Me Section -->
+  <section id="about" class="content-section">
+    <h2 class="section-title">About Me</h2>
+    <p>
+      Hello! I'm <strong>Drushti Pawar</strong>, a Computer Science undergraduate with a keen interest in <strong>network security, encryption, and system protection</strong>.
+      This portfolio presents my hands-on experiments from the <strong>Cryptography and Network Security (CNS)</strong> laboratory, where I explored fundamental techniques that protect data and ensure secure communication over networks.
+    </p>
+    <p>
+      Through these experiments, I implemented classic ciphers, studied cryptographic libraries, understood password security mechanisms, created CAPTCHA systems for user verification, and worked on network security through firewall configurations.
+      Each experiment helped me gain a deeper understanding of how theory translates into real-world applications in the field of cybersecurity.
+    </p>
+    <p>
+      This portfolio serves as both a record of my practical learning and a reflection of my growing interest in data protection, cryptography, and secure systems design.
+    </p>
+  </section>
+
+  <!-- Experiments Section -->
+  <section id="experiments" class="content-section">
+    <h2 class="section-title">CNS Lab Experiments</h2>
+    <p style="text-align: center; max-width: 600px; margin: 0 auto;">
+      The following experiments were performed as part of my Cryptography and Network Security Laboratory course.
+    </p>
+    <ul style="display: table; margin: 20px auto; text-align: left;">
+      <li><a href="exp1.html">Experiment 1: Implementation of Substitution Cipher</a></li>
+      <li><a href="exp2.html">Experiment 2: Demo and Practice on Crypto Library</a></li>
+      <li><a href="exp3.html">Experiment 3: Demonstration of Password Cracking</a></li>
+      <li><a href="exp4.html">Experiment 4: Program to Generate CAPTCHA and Verify User</a></li>
+      <li><a href="exp5.html">Experiment 5: Demonstration of Firewall Configuration for Network Access Control</a></li>
+    </ul>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="content-section">
+    <h2 class="section-title">Get in Touch</h2>
+    <p>If you’d like to discuss my work or share ideas related to cybersecurity and cryptography, feel free to contact me.</p>
+  
+    <div class="contact-form-container">
+      <form action="https://formspree.io/f/xyzeqojq" method="POST" class="contact-form">
+        <input type="text" name="name" placeholder="Your Name" required />
+        <input type="email" name="email" placeholder="Your Email" required />
+        <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit" class="send-button">Send</button>
+      </form>
+    </div>
+  
+    <div class="social-links">
+      <a href="https://github.com/DrushtiGP" target="_blank">GitHub |</a>
+      <a href="https://www.linkedin.com/in/drushti-pawar" target="_blank">LinkedIn</a>
+    </div>
+  </section>
+
+</body>
+</html>

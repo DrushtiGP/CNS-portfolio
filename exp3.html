@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Experiment 3 – Password Cracking Demonstration</title>
+  <link rel="stylesheet" href="experiment.css">
+</head>
+<body>
+<header>
+  <div class="logo"><a href="index.html">CNS Lab Portfolio</a></div>
+  <div class="menu"><a href="index.html#experiments">Home</a></div>
+</header>
+
+<section>
+  <h1>Experiment 3: Demonstration of Password Cracking</h1>
+
+  <h2>Aim</h2>
+  <p>To simulate password cracking using a simple dictionary attack method on SHA-256 hashes.</p>
+
+  <h2>Code</h2>
+  <pre><code>import hashlib
+
+real_password = "secure"
+stored_hash = hashlib.sha256(real_password.encode()).hexdigest()
+dictionary = ["admin", "root", "password", "secure", "guest"]
+
+print("Stored hash:", stored_hash)
+print("\n--- Trying dictionary attack ---")
+
+for guess in dictionary:
+    guess_hash = hashlib.sha256(guess.encode()).hexdigest()
+    print(f"Trying: {guess}")
+    if guess_hash == stored_hash:
+        print(f"✅ Password found: {guess}")
+        break
+else:
+    print("❌ Password not found in dictionary.")
+</code></pre>
+
+
+
+  <h2>Result Screenshot</h2>
+  <div class="screenshot"><img src="Screenshot3.png" alt="Password Cracking Screenshot"></div>
+</section>
+</body>
+</html>

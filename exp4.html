@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Experiment 4 – CAPTCHA Generation</title>
+  <link rel="stylesheet" href="experiment.css">
+</head>
+<body>
+<header>
+  <div class="logo"><a href="index.html">CNS Lab Portfolio</a></div>
+  <div class="menu"><a href="index.html#experiments">Home</a></div>
+</header>
+
+<section>
+  <h1>Experiment 4: Program to Generate CAPTCHA and Verify User</h1>
+
+  <h2>Aim</h2>
+  <p>To generate and verify CAPTCHA input to distinguish human users from bots.</p>
+
+  <h2>Code</h2>
+  <pre><code>import random, string
+
+def generate_captcha(length=5):
+    chars = string.ascii_uppercase + string.digits
+    captcha = ''.join(random.choice(chars) for _ in range(length))
+    return captcha
+
+captcha = generate_captcha()
+print("Generated CAPTCHA:", captcha)
+
+user_input = input("Enter CAPTCHA: ")
+
+if user_input == captcha:
+    print("✅ Verification Successful!")
+else:
+    print("❌ Verification Failed.")
+</code></pre>
+
+
+
+  <h2>Result Screenshot</h2>
+  <div class="screenshot"><img src="Screenshot4.png" alt="CAPTCHA Verification Screenshot"></div>
+</section>
+</body>
+</html>

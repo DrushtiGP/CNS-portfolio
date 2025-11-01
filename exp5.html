@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Experiment 5 – Firewall Configuration</title>
+  <link rel="stylesheet" href="experiment.css">
+</head>
+<body>
+<header>
+  <div class="logo"><a href="index.html">CNS Lab Portfolio</a></div>
+  <div class="menu"><a href="index.html#experiments">Home</a></div>
+</header>
+
+<section>
+  <h1>Experiment 5: Demonstration of Firewall Configuration for Network Access Control</h1>
+
+  <h2>Aim</h2>
+  <p>To understand and simulate basic firewall configuration rules to allow or block specific network ports.</p>
+
+  <h2>Code</h2>
+  <pre><code># Terminal Commands
+sudo ufw enable
+sudo ufw allow 80/tcp
+sudo ufw deny 23/tcp
+sudo ufw allow from 192.168.1.100
+sudo ufw status verbose
+
+# Python Simulation
+allowed_ports = [80, 443]
+blocked_ports = [23, 21]
+
+def check_access(port):
+    if port in allowed_ports:
+        return f"Access to port {port} ✅ ALLOWED"
+    elif port in blocked_ports:
+        return f"Access to port {port} ❌ BLOCKED"
+    else:
+        return f"Access to port {port} ⚠️ UNKNOWN"
+
+for p in [80, 23, 53]:
+    print(check_access(p))
+</code></pre>
+
+
+
+  <h2>Result Screenshot</h2>
+  <div class="screenshot"><img src="Screenshot5.png" alt="Firewall Configuration Screenshot"></div>
+</section>
+</body>
+</html>

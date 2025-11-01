@@ -1,0 +1,139 @@
+/* ============================
+   CNS LAB EXPERIMENTS THEME
+============================ */
+:root {
+  --primary: #2C3E50;
+  --secondary: #34495E;
+  --accent: #7F8C8D;
+  --bg: #ECF0F1;
+  --white: #FFFFFF;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Open Sans', sans-serif;
+  background: var(--bg);
+  color: var(--primary);
+  line-height: 1.7;
+  padding: 0 1rem;
+}
+
+/* Navbar */
+header {
+  background: var(--white);
+  position: fixed;
+  width: 100%;
+  top: 0;
+  padding: 1rem 1.5rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  z-index: 10;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo a {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: var(--primary);
+}
+.menu a {
+  color: var(--primary);
+  margin: 0 1rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+.menu a:hover {
+  color: var(--accent);
+}
+
+/* Hero */
+#hero {
+  padding: 8rem 1rem 3rem;
+  background: var(--secondary);
+  color: var(--white);
+  text-align: center;
+}
+#hero h1 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+#hero .tagline {
+  font-size: 1.1rem;
+  display: block;
+  max-width: 600px;
+  margin: 0 auto;
+  color: #f4f4f4;
+}
+
+/* Sections */
+.content-section {
+  background: var(--white);
+  padding: 3rem 1.5rem;
+  margin: 2rem auto;
+  border-radius: 10px;
+  max-width: 900px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+}
+.section-title {
+  text-align: center;
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: var(--primary);
+  margin-bottom: 1rem;
+  position: relative;
+}
+.section-title::after {
+  content: '';
+  width: 60px;
+  height: 3px;
+  background: var(--accent);
+  display: block;
+  margin: 10px auto 0;
+  border-radius: 3px;
+}
+
+.content-section ol {
+  margin: 1rem 2rem;
+}
+.content-section li {
+  margin-bottom: 0.75rem;
+}
+
+/* Code Block */
+.code-block {
+  background: #2d2d2d;
+  color: #f8f8f2;
+  padding: 1.5rem;
+  border-radius: 8px;
+  font-family: 'Courier New', monospace;
+  font-size: 0.95rem;
+  text-align: center;
+  margin: 2rem auto;
+  max-width: 90%;
+  overflow-x: auto;
+}
+
+/* Screenshot Section */
+.image-wrapper {
+  text-align: center;
+  margin: 1.5rem 0;
+}
+.case-image {
+  max-width: 90%;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  #hero h1 { font-size: 1.5rem; }
+  .content-section { padding: 2rem 1rem; }
+}
